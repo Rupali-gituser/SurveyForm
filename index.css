@@ -1,0 +1,25 @@
+body{
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    background-color: rgb(161, 203, 255);
+}
+h1{
+    margin-top: 15vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 90px;
+    color: rgba(39, 64, 88, 0.703)
+}
+p{  font-family: Verdana, Geneva, Tahoma, sans-serif; 
+    font-size: larger;
+}
+a{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    margin-top: 40px;
+    text-decoration: none;
+    color: white;
+    background-color: rgb(29, 180, 235);
+    padding: 10px 20px;
+    border-radius: 5px;
+}

@@ -1,0 +1,85 @@
+
+
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction: column;
+    background-image: url("survey.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment:fixed ;
+   
+}
+
+  
+
+fieldset{
+    color:white;
+    border:2px solid white;
+    backdrop-filter:blur(50px);
+    border-radius: 4px;
+    /* margin-left:250px; */
+    height:1065px;
+    width:850px;
+}
+
+
+
+h1{ 
+    color:white;
+    text-align:center;
+    text-decoration: underline;
+}
+p{
+    color:white;
+    text-align: center;
+}
+
+
+label{
+    color:white;
+    margin-left: 30px;
+}
+.details{
+    color:black;
+    margin-top:10px;
+    margin-left:30px;
+    height:30px;
+    width:90%;
+    
+}
+.code{
+    color:white;
+    text-align: left;
+    margin-left:30px;
+}
+.recommdation{
+    color:white;
+    margin-left:30px;
+    margin-bottom:15px;
+}
+.improve{
+    color:white;
+    margin-left:30px;
+}
+input{
+    
+    background-color: white;
+    color: black;
+}
+
+
+#comment{
+    color: black;
+    height:100px;
+}
+
+#button{
+    color:white;
+    background-color: rgb(14, 214, 154);
+    height:40px;
+}
+
+

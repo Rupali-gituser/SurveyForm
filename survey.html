@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="survey.css">
+    <title>survey-form</title>
+</head>
+<body>
+    
+    <h1>Survey-form</h1>
+    <p>Thank you for taking the time to help us improve the platform</p>
+    <fieldset>
+    
+    
+    <form action="http://localhost:5000/submit" method="POST">
+
+            <br>
+            
+            <label id="name">Name :</label>
+            <br>
+            <input type="text" name="name"  class="details" placeholder="Enter your name">
+            <br><br>
+            <label for="email">Email :</label>
+            <br>
+            <input type="email"  name="email"class="details"  placeholder="Enter your email">
+            <br><br>
+            <label for="age">Age:</label>
+            <br>
+            <input type="age" name="age" class="details" placeholder="Enter your age">
+            <br><br>
+            <label for="role">Which option best describes your current role</label>
+            <br>
+            <select id="select"  name="role"  class="details" >
+                <option value="Under Graduate">Under Graduate</option>
+                <option value="Graduate">Graduate</option>
+                <option value="School student">School student</option>
+                <option value="other">Other</option>
+            </select>
+            <br>
+            
+                <p class="code">In Which Field you are interested ?</p>
+            <div class="recommdation">
+                <input type="radio" name="interest" value=" CS">Computer Science<br><br>
+                <input type="radio" name="interest" value="AI">Artificial Intelligence<br><br>
+                <input type="radio" name="interest" value="DS">Data Science
+                
+            </div>
+            <label for="feature">select your branch?</label>
+            <br>
+            <select id="select" name="branch" class="details">
+                                
+                <option value="AI-ML">AI-ML</option>
+                <option value="CSIT">CSIT</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Mechanical">Mechanical</option>
+                <option value="other">Other</option>
+
+            </select>
+            <br>
+            <p class="code">What would you like to see improved?</p>
+            <input type="checkbox"  value="Videos" name="improvements" class="improve" id="videos">Videos<br><br>
+            <input type="checkbox"  value="Challenges" name="improvements" class="improve" id="challenges">Challenges<br><br>
+            <input type="checkbox" value="City Meetups" name="improvements" class="improve" id="city-meetups">City Meetups<br><br>
+            <input type="checkbox" value="Forum" name="improvements" class="improve" id="forum">Forum<br><br>
+            <input type="checkbox" value="Additional Courses" name="improvements" class="improve" id="add-course">Additional courses<br><br>
+
+            <p class="code"> Any comment or suggestion</p>
+            <textarea name="comments" id="comment"  class="details" placeholder="Enter your comment here"></textarea>
+            <br><br>
+            <button type="submit" value="submit" class="details" id="button">Submit</button>
+
+            
+           
+
+
+        
+    
+    </form>
+  </fieldset>
+
+
+    
+</body>
+</html>
